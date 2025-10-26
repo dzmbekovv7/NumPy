@@ -1,0 +1,53 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter runtime files
+.jupyter/
+*.json
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# VSCode and other IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Data files (optional — uncomment if large or sensitive)
+# data/
+# *.csv
+# *.tsv
+# *.xlsx
+# *.json
+# *.pickle
+
+# Environment files
+*.env
+
+# Python package manager
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
